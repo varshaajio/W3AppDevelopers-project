@@ -1,0 +1,4 @@
+- [W3AppDevelopers CMS Stack](w3app-stack.md) — MERN CMS: React 19 + Vite + Wouter + Tailwind (frontend), Express + Drizzle ORM + PostgreSQL (backend), pnpm monorepo
+- [Service Pages Pattern](service-pages.md) — All services use /services/:id route with data in ServiceDetail.tsx serviceData record; 11 slugs exist as of June 2026
+- [Blog Seeding](blog-seeding.md) — Static blogs seeded into DB on startup via seedBlogs.ts; only runs if blogsTable is empty
+- [Admin Dashboard Notes](admin-notes.md) — Admin has: Dashboard, Blogs, Contacts, Leads, Clients, Projects, Services, Products, Settings. DB tables: leads, clients, projects, quotes, activityLogs all exist
